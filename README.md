@@ -9,3 +9,6 @@ by App Store Connect.
 The app itself lives in a private repository. Nothing here exposes its source.
 
 Contact: nametheplane@llorracc.org
+
+Name That Plane © 2026 Christopher D. Carroll. All rights reserved; licenses are
+available on request at the contact address above.
